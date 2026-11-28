@@ -49,3 +49,4 @@ slprj/
 # kept for context only, nothing in the build reads these. See
 # tools/CLAUDE.md for what's here and why.
 reference-material/
+.gemini/
